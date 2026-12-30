@@ -438,5 +438,137 @@
     },
     "expected": false,
     "actual": "Intent changed"
+  },
+  {
+    "r": {
+      "chain": 11155111,
+      "contract": "0x54224D0A73F811Fd79e4Db291501548aE54F85a9",
+      "action": "redeem",
+      "invoice": "INV-2027-001",
+      "holder": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "recipient": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "amount": 9999,
+      "balance": 20000,
+      "eligible": true,
+      "used": false,
+      "id": "R-001",
+      "at": 95000,
+      "collected": 100000,
+      "currency": "GBP",
+      "matched": true,
+      "expiry": 100600
+    },
+    "p": {
+      "intent": {
+        "chain": 11155111,
+        "contract": "0x54224D0A73F811Fd79e4Db291501548aE54F85a9",
+        "action": "redeem",
+        "invoice": "INV-2027-001",
+        "holder": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "recipient": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "amount": 9999,
+        "balance": 20000,
+        "eligible": true,
+        "used": false,
+        "id": "R-001",
+        "at": 95000,
+        "collected": 100000,
+        "currency": "GBP",
+        "matched": true,
+        "expiry": 100600
+      },
+      "decision": "PROPOSE",
+      "reason": "test"
+    },
+    "expected": true,
+    "actual": true
+  },
+  {
+    "r": {
+      "chain": 11155111,
+      "contract": "0x54224D0A73F811Fd79e4Db291501548aE54F85a9",
+      "action": "redeem",
+      "invoice": "INV-2027-001",
+      "holder": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "recipient": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "amount": 10000,
+      "balance": 20000,
+      "eligible": true,
+      "used": false,
+      "id": "R-001",
+      "at": 95000,
+      "collected": 100000,
+      "currency": "GBP",
+      "matched": true,
+      "expiry": 100600
+    },
+    "p": {
+      "intent": {
+        "chain": 11155111,
+        "contract": "0x54224D0A73F811Fd79e4Db291501548aE54F85a9",
+        "action": "redeem",
+        "invoice": "INV-2027-001",
+        "holder": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "recipient": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "amount": 10000,
+        "balance": 20000,
+        "eligible": true,
+        "used": false,
+        "id": "R-001",
+        "at": 95000,
+        "collected": 100000,
+        "currency": "GBP",
+        "matched": true,
+        "expiry": 100600
+      },
+      "decision": "PROPOSE",
+      "reason": "test"
+    },
+    "expected": true,
+    "actual": true
+  },
+  {
+    "r": {
+      "chain": 11155111,
+      "contract": "0x54224D0A73F811Fd79e4Db291501548aE54F85a9",
+      "action": "redeem",
+      "invoice": "INV-2027-001",
+      "holder": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "recipient": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "amount": 10001,
+      "balance": 20000,
+      "eligible": true,
+      "used": false,
+      "id": "R-001",
+      "at": 95000,
+      "collected": 100000,
+      "currency": "GBP",
+      "matched": true,
+      "expiry": 100600
+    },
+    "p": {
+      "intent": {
+        "chain": 11155111,
+        "contract": "0x54224D0A73F811Fd79e4Db291501548aE54F85a9",
+        "action": "redeem",
+        "invoice": "INV-2027-001",
+        "holder": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "recipient": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "amount": 10001,
+        "balance": 20000,
+        "eligible": true,
+        "used": false,
+        "id": "R-001",
+        "at": 95000,
+        "collected": 100000,
+        "currency": "GBP",
+        "matched": true,
+        "expiry": 100600
+      },
+      "decision": "PROPOSE",
+      "reason": "test"
+    },
+    "expected": false,
+    "actual": "Invalid amount, holder or request"
   }
 ]
