@@ -8,9 +8,11 @@ The recording follows Account 3 through request R-001. Desktop and chat switches
 | Time | What to verify |
 | --- | --- |
 | 00:00 | The eligible investor holds 10,000 RCV and submits R-001 against the recorded simulated collection. |
-| 00:24 | The dashboard displays the proposal. The holder reviews the parameters and signs via MetaMask on Sepolia. |
-| 00:56 | The [confirmed redemption](https://sepolia.etherscan.io/tx/0xda599aae29e912118338ac4db7ed77ff079f9e9a862e6fa63eabaeaba044429a) leaves 90,000 RCV outstanding, zero in the investor wallet and £10,000 payable. Cash remains pending. |
-| 01:01 | Reusing R-001 triggers a [rejection](evidence/sepolia-replay-rejection.json) before a second transaction is sent. |
+| 00:24–00:30 | Receiva displays the agent's proposal and reasons for proceeding. |
+| 00:33 | The holder reviews R-001 and selects “Approve in MetaMask”. |
+| 00:42 | Account 3 confirms the 10,000 RCV redemption in MetaMask. |
+| 00:49 | The [confirmed redemption](https://sepolia.etherscan.io/tx/0xda599aae29e912118338ac4db7ed77ff079f9e9a862e6fa63eabaeaba044429a) leaves 90,000 RCV outstanding, zero in the investor wallet and £10,000 payable. Cash remains pending. |
+| 00:56–01:04 | Reusing R-001 triggers a [rejection](evidence/sepolia-replay-rejection.json) before a second transaction is sent. |
 
 ## Reproduce
 Node 22 or 24, npm install --ignore-scripts, npm test, npm start. Open http://127.0.0.1:4173 in Chrome. Only run locally, one reviewer at a time. Tests use in-memory Ganache chain 1337. Local negative cases use static calls. See evidence/local.json and evidence/gate-tests.json. These are not public receipts. Ganache may fall back to JavaScript. No keys needed.
