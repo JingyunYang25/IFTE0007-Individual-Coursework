@@ -38,3 +38,9 @@ Run `node replay.js` after installation to check the preserved approvals, decode
 | [Replay output](evidence/replay.txt) | Block numbers and transaction hashes |
 
 The simulated cash receipt covers £90,000 outstanding face and £10,000 payable. The [receipt](evidence/sepolia-redemption.json) records a liability. The bank payment remains pending. The duplicate demonstration did not send a second transaction. The independent contract test checks the revert using a static call.
+
+## Additional evidence and offline checks
+
+Run `node verify-extra.js` after installation. The [raw Sepolia creation receipt](deployment-receipt.json) was obtained with eth_getTransactionReceipt via PublicNode on 30 December 2026 and its fields cross-checked with dRPC. Offline checks compare it with the deployment summary.
+
+[R-9002](semantic-review.json) is an isolated, synthetic agent exercise using the R-001 holder and pre-burn balance, a new simulated digest and an assumed matching attestation. The remittance permits reversal. Codex inspected the request and chose STOP under [the review instructions](agent/SKILL.md). No transaction or wallet interaction occurred. At the simulated request time (expiry less 900 seconds), a hypothetical PROPOSE passes the structural gate. The actual STOP fails it. The script replays the gate decisions, not model inference. This single case does not measure accuracy.
