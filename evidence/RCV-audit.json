@@ -1,0 +1,320 @@
+{
+  "chainId": 11155111,
+  "block": 12445489,
+  "contract": "0x54224D0A73F811Fd79e4Db291501548aE54F85a9",
+  "totalSupply": "90000",
+  "holders": [
+    {
+      "address": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "balance": "40000",
+      "eligible": true,
+      "type": "Delegated"
+    },
+    {
+      "address": "0xeCB18BA9713C679e1C6279e23e1D500e313f5c08",
+      "balance": "0",
+      "eligible": true,
+      "type": "Delegated"
+    },
+    {
+      "address": "0x0742Dc236Fa2276d40dB2381d61CAE94b034B8Fc",
+      "balance": "10000",
+      "eligible": true,
+      "type": "EOA"
+    },
+    {
+      "address": "0xAF6f8B464d366797A6F2d5b65d09D63fc7A52127",
+      "balance": "10000",
+      "eligible": true,
+      "type": "Delegated"
+    },
+    {
+      "address": "0xB8Dff0Df2017BABa51c305dEAdfF073DcB1eC2C8",
+      "balance": "10000",
+      "eligible": true,
+      "type": "Contract"
+    },
+    {
+      "address": "0xFb36eD3F4F08615120f664879b80B130D35ce7f3",
+      "balance": "10000",
+      "eligible": true,
+      "type": "EOA"
+    },
+    {
+      "address": "0x51e02203693A6e8851350754B7f2a8b81F15Fa5F",
+      "balance": "10000",
+      "eligible": true,
+      "type": "EOA"
+    }
+  ],
+  "txs": [
+    {
+      "block": 12443808,
+      "hash": "0xacf40269f1af0374ea2d70d4209af93e6b1ce0f75f331e378995b178b570a84e",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": ""
+    },
+    {
+      "block": 12443833,
+      "hash": "0x0eeaf496e74f7854f7ba769fddcb13669f13c2fc1d81d53aee7ad0d20d2869d3",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Transfer"
+    },
+    {
+      "block": 12443892,
+      "hash": "0x4e8dd9db7f9ddc7bb400afc3b6965017edf724db2a8e736f06ea4b633ce52b2d",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Eligibility"
+    },
+    {
+      "block": 12443897,
+      "hash": "0x2e455aeb6659fe347870cedc135e56b09aab5a4fcb3daa38710ca358a462325e",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Transfer"
+    },
+    {
+      "block": 12443911,
+      "hash": "0x6befa514993481f936629ba5460ddfdcaa5f4275d0c69a28d317596bd2fd0425",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Collection"
+    },
+    {
+      "block": 12443954,
+      "hash": "0xda599aae29e912118338ac4db7ed77ff079f9e9a862e6fa63eabaeaba044429a",
+      "from": "0xeCB18BA9713C679e1C6279e23e1D500e313f5c08",
+      "status": 1,
+      "events": "Transfer+PayableRecorded"
+    },
+    {
+      "block": 12445356,
+      "hash": "0x0959777efae943b3ce0ddc87048897f0294191531f70586f4f632cb60a10d1f8",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Eligibility"
+    },
+    {
+      "block": 12445364,
+      "hash": "0x5f57cb1582772613f9aa64becfc29d57da01ed5dd7ddb2bbff6a0cd3dff8f43e",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Transfer"
+    },
+    {
+      "block": 12445403,
+      "hash": "0x481c721694675b6e443f802a97b2a236d7cf374c4e531c3a82693b60f4473c10",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Eligibility"
+    },
+    {
+      "block": 12445408,
+      "hash": "0x63057704deafba6eaa6194c5235482c8bfa0e4af9d1aaa92237a97b10f1179cd",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Transfer"
+    },
+    {
+      "block": 12445432,
+      "hash": "0xd22bfa049d03bbed3bd605f5e7b33989b5bdc1f62f14429531683672bf164843",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Eligibility"
+    },
+    {
+      "block": 12445435,
+      "hash": "0xa53c3495d59f73b455db672043e2762fbd97a3266cbc478937a301baadfc81e7",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Transfer"
+    },
+    {
+      "block": 12445460,
+      "hash": "0x41d76ea58477eaad049440b5b6cebdd9b023a54f34cbfef4653e788786cdd565",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Eligibility"
+    },
+    {
+      "block": 12445464,
+      "hash": "0xbe1b1f6cb60524daaf8eb89c25a6f3e5c90819ebf42d2408fd1a6449ef2f00d1",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Transfer"
+    },
+    {
+      "block": 12445482,
+      "hash": "0x9265853a1aa85d8e57ad19d3ab4dd7705141f6914145290d08a15208f01ae21b",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Eligibility"
+    },
+    {
+      "block": 12445487,
+      "hash": "0xea99e78c200ae9cc02e86823c838d27da6376c3d5ec19637a47f1513ea47cabb",
+      "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+      "status": 1,
+      "events": "Transfer"
+    }
+  ],
+  "events": [
+    {
+      "block": 12443833,
+      "hash": "0x0eeaf496e74f7854f7ba769fddcb13669f13c2fc1d81d53aee7ad0d20d2869d3",
+      "name": "Transfer",
+      "args": [
+        "0x0000000000000000000000000000000000000000",
+        "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+        "100000"
+      ]
+    },
+    {
+      "block": 12443892,
+      "hash": "0x4e8dd9db7f9ddc7bb400afc3b6965017edf724db2a8e736f06ea4b633ce52b2d",
+      "name": "Eligibility",
+      "args": [
+        "0xeCB18BA9713C679e1C6279e23e1D500e313f5c08",
+        "true"
+      ]
+    },
+    {
+      "block": 12443897,
+      "hash": "0x2e455aeb6659fe347870cedc135e56b09aab5a4fcb3daa38710ca358a462325e",
+      "name": "Transfer",
+      "args": [
+        "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+        "0xeCB18BA9713C679e1C6279e23e1D500e313f5c08",
+        "10000"
+      ]
+    },
+    {
+      "block": 12443911,
+      "hash": "0x6befa514993481f936629ba5460ddfdcaa5f4275d0c69a28d317596bd2fd0425",
+      "name": "Collection",
+      "args": [
+        "0xb53ac0acd0fa30a5bfa609b9c0bca0c28fe63e12fb647cf771a710d65dcc9063",
+        "1798648152"
+      ]
+    },
+    {
+      "block": 12443954,
+      "hash": "0xda599aae29e912118338ac4db7ed77ff079f9e9a862e6fa63eabaeaba044429a",
+      "name": "Transfer",
+      "args": [
+        "0xeCB18BA9713C679e1C6279e23e1D500e313f5c08",
+        "0x0000000000000000000000000000000000000000",
+        "10000"
+      ]
+    },
+    {
+      "block": 12443954,
+      "hash": "0xda599aae29e912118338ac4db7ed77ff079f9e9a862e6fa63eabaeaba044429a",
+      "name": "PayableRecorded",
+      "args": [
+        "0xbb37ed0a0b43980b7c8be82a818575e2e03ea11a7e4ad91fdc14af3ca723d050",
+        "0xeCB18BA9713C679e1C6279e23e1D500e313f5c08",
+        "10000",
+        "0xb53ac0acd0fa30a5bfa609b9c0bca0c28fe63e12fb647cf771a710d65dcc9063"
+      ]
+    },
+    {
+      "block": 12445356,
+      "hash": "0x0959777efae943b3ce0ddc87048897f0294191531f70586f4f632cb60a10d1f8",
+      "name": "Eligibility",
+      "args": [
+        "0x0742Dc236Fa2276d40dB2381d61CAE94b034B8Fc",
+        "true"
+      ]
+    },
+    {
+      "block": 12445364,
+      "hash": "0x5f57cb1582772613f9aa64becfc29d57da01ed5dd7ddb2bbff6a0cd3dff8f43e",
+      "name": "Transfer",
+      "args": [
+        "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+        "0x0742Dc236Fa2276d40dB2381d61CAE94b034B8Fc",
+        "10000"
+      ]
+    },
+    {
+      "block": 12445403,
+      "hash": "0x481c721694675b6e443f802a97b2a236d7cf374c4e531c3a82693b60f4473c10",
+      "name": "Eligibility",
+      "args": [
+        "0xAF6f8B464d366797A6F2d5b65d09D63fc7A52127",
+        "true"
+      ]
+    },
+    {
+      "block": 12445408,
+      "hash": "0x63057704deafba6eaa6194c5235482c8bfa0e4af9d1aaa92237a97b10f1179cd",
+      "name": "Transfer",
+      "args": [
+        "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+        "0xAF6f8B464d366797A6F2d5b65d09D63fc7A52127",
+        "10000"
+      ]
+    },
+    {
+      "block": 12445432,
+      "hash": "0xd22bfa049d03bbed3bd605f5e7b33989b5bdc1f62f14429531683672bf164843",
+      "name": "Eligibility",
+      "args": [
+        "0xB8Dff0Df2017BABa51c305dEAdfF073DcB1eC2C8",
+        "true"
+      ]
+    },
+    {
+      "block": 12445435,
+      "hash": "0xa53c3495d59f73b455db672043e2762fbd97a3266cbc478937a301baadfc81e7",
+      "name": "Transfer",
+      "args": [
+        "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+        "0xB8Dff0Df2017BABa51c305dEAdfF073DcB1eC2C8",
+        "10000"
+      ]
+    },
+    {
+      "block": 12445460,
+      "hash": "0x41d76ea58477eaad049440b5b6cebdd9b023a54f34cbfef4653e788786cdd565",
+      "name": "Eligibility",
+      "args": [
+        "0xFb36eD3F4F08615120f664879b80B130D35ce7f3",
+        "true"
+      ]
+    },
+    {
+      "block": 12445464,
+      "hash": "0xbe1b1f6cb60524daaf8eb89c25a6f3e5c90819ebf42d2408fd1a6449ef2f00d1",
+      "name": "Transfer",
+      "args": [
+        "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+        "0xFb36eD3F4F08615120f664879b80B130D35ce7f3",
+        "10000"
+      ]
+    },
+    {
+      "block": 12445482,
+      "hash": "0x9265853a1aa85d8e57ad19d3ab4dd7705141f6914145290d08a15208f01ae21b",
+      "name": "Eligibility",
+      "args": [
+        "0x51e02203693A6e8851350754B7f2a8b81F15Fa5F",
+        "true"
+      ]
+    },
+    {
+      "block": 12445487,
+      "hash": "0xea99e78c200ae9cc02e86823c838d27da6376c3d5ec19637a47f1513ea47cabb",
+      "name": "Transfer",
+      "args": [
+        "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+        "0x51e02203693A6e8851350754B7f2a8b81F15Fa5F",
+        "10000"
+      ]
+    }
+  ]
+}
