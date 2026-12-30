@@ -1,5 +1,17 @@
 # Receiva | IFTE0007 development prototype
 Single fictional INV-2027-001. The issuer models a contractual claim limited to invoice proceeds. This prototype cannot establish assignment, prove bank settlement or prevent external double financing. A 90-day £100,000 face invoice issued at £98,000 implies £2,000 gross discount, 2.0408% holding return if paid in full. No actual money moves. Shortfalls freeze full redemption for manual investigation. One whole RCV corresponds to £1 face. Only the issuer qualifies holders and attests collection. The issuer is also initially eligible. Issuer compromise and holder freezes remain risks.
+## Recorded walkthrough
+[Watch or download the Sepolia redemption (MP4, 1:04)](./receiva-walkthrough.mp4)
+
+The recording follows Account 3 through request R-001. Desktop and chat switches during the supervised review were removed for privacy. The remaining interface footage runs at normal speed in its original order, without narration or overlays. The [tool log](evidence/R-001.log) documents the off-screen Codex review.
+
+| Time | What to verify |
+| --- | --- |
+| 00:00 | The eligible investor holds 10,000 RCV and submits R-001 against the recorded simulated collection. |
+| 00:24 | The dashboard displays the proposal. The holder reviews the parameters and signs via MetaMask on Sepolia. |
+| 00:56 | The [confirmed redemption](https://sepolia.etherscan.io/tx/0xda599aae29e912118338ac4db7ed77ff079f9e9a862e6fa63eabaeaba044429a) leaves 90,000 RCV outstanding, zero in the investor wallet and £10,000 payable. Cash remains pending. |
+| 01:01 | Reusing R-001 triggers a [rejection](evidence/sepolia-replay-rejection.json) before a second transaction is sent. |
+
 ## Reproduce
 Node 22 or 24, npm install --ignore-scripts, npm test, npm start. Open http://127.0.0.1:4173 in Chrome. Only run locally, one reviewer at a time. Tests use in-memory Ganache chain 1337. Local negative cases use static calls. See evidence/local.json and evidence/gate-tests.json. These are not public receipts. Ganache may fall back to JavaScript. No keys needed.
 ## Remix
