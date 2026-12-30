@@ -1,0 +1,15 @@
+{
+  "intent": {
+    "chain": 11155111,
+    "contract": "0x54224D0A73F811Fd79e4Db291501548aE54F85a9",
+    "signer": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+    "fn": "qualify",
+    "args": [
+      "0xeCB18BA9713C679e1C6279e23e1D500e313f5c08",
+      true
+    ],
+    "proposal": null
+  },
+  "at": 1798647960,
+  "stage": "UI consent only"
+}

@@ -1,0 +1,28 @@
+# Receiva | IFTE0007 development prototype
+Single fictional INV-2027-001. The issuer models a contractual claim limited to invoice proceeds. This prototype cannot establish assignment, prove bank settlement or prevent external double financing. A 90-day £100,000 face invoice issued at £98,000 implies £2,000 gross discount, 2.0408% holding return if paid in full. No actual money moves. Shortfalls freeze full redemption for manual investigation. One whole RCV corresponds to £1 face. Only the issuer qualifies holders and attests collection. The issuer is also initially eligible. Issuer compromise and holder freezes remain risks.
+## Reproduce
+Node 22 or 24, npm install --ignore-scripts, npm test, npm start. Open http://127.0.0.1:4173 in Chrome. Only run locally, one reviewer at a time. Tests use in-memory Ganache chain 1337. Local negative cases use static calls. See evidence/local.json and evidence/gate-tests.json. These are not public receipts. Ganache may fall back to JavaScript. No keys needed.
+## Remix
+Copy contracts/ReceivaToken.sol into Remix. Solidity 0.8.30, Shanghai, optimizer enabled 200 runs, OpenZeppelin Contracts 5.4.0 imported via versioned npm path. Choose ReceivaToken, Browser Extension on Sepolia 11155111, value 0 ETH. Set due to the Unix seconds for the simulated past maturity (e.g. 1798761600 for 2027-01-01 UTC only when already past, or 1795996800 for 2026-11-30). Preserve compiler settings, transaction hash and contract address. This is a historical replay with issuance after simulated maturity, not a real financing timeline.
+## Walkthrough
+Verify deployment independently. Paste its address and load. Use issuer to issue once, qualify a second test account and transfer 10,000. Attest full simulated collection. Switch to qualified holder with test gas and reload. Read the record. Submit a unique R-number request. In supervised Codex use agent/SKILL.md from this directory. Read decision, verify intent and sign in wallet. The proposal expires after 15 minutes. Reconcile via node agent/review.js result. Re-submit the same ID to demonstrate rejection. Files under evidence include timestamped snapshots plus latest aliases. Save actual console transcripts separately. Review wallet metadata before sharing.
+## Scope
+Browser policy gates the supervised flow. Direct calls still require the holder signature and on-chain constraints but need no AI recommendation. The request ID prevents exact replay only. The amount ceiling is per call. The on-chain burn creates a payable, not proof of payment. No automated bank payout. The dashboard trusts the manually selected contract and local files. Test fixtures are not live AI results.
+Design references: IFTE0007 seminars 3, 6 and 8 (skill, ERC-20 and evidence workflow), lecture 9 p.42, OpenZeppelin ERC20. The recorded deployment used the simulated maturity 1795996800. Both test accounts were controlled by one student. A new deployment requires changing the pinned address in agent/gate.js and corresponding tests. Use a separate working copy for new runs.
+
+
+## Recorded Sepolia run
+[Deployment](https://sepolia.etherscan.io/tx/0xacf40269f1af0374ea2d70d4209af93e6b1ce0f75f331e378995b178b570a84e) • [ReceivaToken](https://sepolia.etherscan.io/address/0x54224d0a73f811fd79e4db291501548ae54f85a9) • Chain 11155111
+
+Run `node replay.js` after installation to check the preserved approvals, decoded contract events, balance changes and rejection records. This verifies consistency of saved evidence offline. It does not repeat the model inference or independently authenticate the chain. The observed wallet transactions used an intermediary. The replay checks events emitted by ReceivaToken and the signed account, rather than assuming the outer destination is the token.
+
+| Evidence | What to check |
+| --- | --- |
+| [Issuance](evidence/01-issuance.jpg) | Supply and issuer balance rise to 100,000 RCV |
+| [Transfer](evidence/02-transfer.jpg) | Issuer retains 90,000 RCV. Supply stays at 100,000 |
+| [Redemption activity](evidence/03-redemption-activity.jpg) | R-001 burns 10,000 RCV. Investor holds zero |
+| [Duplicate](evidence/04-rejection.jpg) | The interface reads the used identifier and stops before signing |
+| [Review log](evidence/R-001.log) and [over-limit log](evidence/R-9001.log) | Supervised tool outputs and decisions |
+| [Replay output](evidence/replay.txt) | Block numbers and transaction hashes |
+
+The simulated cash receipt covers £90,000 outstanding face and £10,000 payable. The [receipt](evidence/sepolia-redemption.json) records a liability. The bank payment remains pending. The duplicate demonstration did not send a second transaction. The independent contract test checks the revert using a static call.

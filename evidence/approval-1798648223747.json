@@ -1,0 +1,32 @@
+{
+  "intent": {
+    "chain": 11155111,
+    "contract": "0x54224D0A73F811Fd79e4Db291501548aE54F85a9",
+    "signer": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+    "fn": "attest",
+    "args": [
+      "0xb53ac0acd0fa30a5bfa609b9c0bca0c28fe63e12fb647cf771a710d65dcc9063",
+      1798648152,
+      100000
+    ],
+    "proposal": null,
+    "preflight": {
+      "contract": "0x54224D0A73F811Fd79e4Db291501548aE54F85a9",
+      "investor": "0xeCB18BA9713C679e1C6279e23e1D500e313f5c08",
+      "balance": "10000",
+      "eligible": true,
+      "block": 12443904,
+      "blockTime": 1798648152,
+      "localTime": 1798648174,
+      "statement": {
+        "invoice": "INV-2027-001",
+        "currency": "GBP",
+        "collected": 100000,
+        "at": 1798648152,
+        "note": "INV-2027-001 · Cleared in full"
+      }
+    }
+  },
+  "at": 1798648223,
+  "stage": "UI consent only"
+}

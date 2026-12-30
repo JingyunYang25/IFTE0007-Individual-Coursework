@@ -1,0 +1,7 @@
+PASS issue 12443833 0x0eeaf496e74f7854f7ba769fddcb13669f13c2fc1d81d53aee7ad0d20d2869d3
+PASS qualify 12443892 0x4e8dd9db7f9ddc7bb400afc3b6965017edf724db2a8e736f06ea4b633ce52b2d
+PASS transfer 12443897 0x2e455aeb6659fe347870cedc135e56b09aab5a4fcb3daa38710ca358a462325e
+PASS attest 12443911 0x6befa514993481f936629ba5460ddfdcaa5f4275d0c69a28d317596bd2fd0425
+PASS redeem 12443954 0xda599aae29e912118338ac4db7ed77ff079f9e9a862e6fa63eabaeaba044429a
+PASS R-9001 stopped and R-001 duplicate blocked before signing
+Simulated GBP 100000 = 90000 outstanding face + 10000 unpaid payable. No bank payout evidenced.

@@ -1,0 +1,1 @@
+2026-12-30T16:28:57Z — Sepolia simulated full collection INV-2027-001 GBP 100000. Dashboard static call returned "invalid time" before signature. Browser used local wall clock. Revised simulation to date newly generated mock statements at latest block time and stop when absolute clock skew exceeds 120 seconds. Contract unchanged.

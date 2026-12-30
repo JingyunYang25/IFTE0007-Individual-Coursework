@@ -1,0 +1,11 @@
+{
+  "source": "Remix and Sepolia Etherscan UI (deployment summary, not raw RPC receipt)",
+  "chainId": 11155111,
+  "contract": "0x54224d0a73f811fd79e4db291501548ae54f85a9",
+  "from": "0x1aB4059C7F2e2f66CFd9B5a219fE596aBDE6aA18",
+  "transactionHash": "0xacf40269f1af0374ea2d70d4209af93e6b1ce0f75f331e378995b178b570a84e",
+  "blockNumber": 12443808,
+  "status": "Success",
+  "valueWei": "0",
+  "explorer": "https://sepolia.etherscan.io/tx/0xacf40269f1af0374ea2d70d4209af93e6b1ce0f75f331e378995b178b570a84e"
+}
