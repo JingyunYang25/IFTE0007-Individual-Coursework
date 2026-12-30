@@ -9,4 +9,14 @@ for(const [change,decision,expected] of [[{},'PROPOSE',true],[{contract:'0x'+'a'
  let actual;try{actual=run(r,p)}catch(e){actual=e.message}
  assert.equal(actual===true,expected);log.push({r,p,expected,actual})
 }
-fs.writeFileSync('evidence/gate-tests.json',JSON.stringify(log,null,2));console.log('10 policy cases passed')
+// E6: isolate the single-request cap with sufficient funds and matching intent.
+for (const amount of [9999, 10000, 10001]) {
+  const r = {...base, balance: 20000, amount}
+  const p = {intent: r, decision: 'PROPOSE', reason: 'test'}
+  const expected = amount <= 10000
+  let actual
+  try { actual = run(r, p) } catch (error) { actual = error.message }
+  assert.equal(actual, expected ? true : 'Invalid amount, holder or request')
+  log.push({r, p, expected, actual})
+}
+fs.writeFileSync('evidence/gate-tests.json',JSON.stringify(log,null,2));console.log(log.length + ' policy cases passed')
