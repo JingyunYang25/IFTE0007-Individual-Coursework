@@ -1,6 +1,11 @@
 # Receiva | IFTE0007 development prototype
 Single fictional INV-2027-001. The issuer models a contractual claim limited to invoice proceeds. This prototype cannot establish assignment, prove bank settlement or prevent external double financing. A 90-day £100,000 face invoice issued at £98,000 implies £2,000 gross discount, 2.0408% holding return if paid in full. No actual money moves. Shortfalls freeze full redemption for manual investigation. One whole RCV corresponds to £1 face. Only the issuer qualifies holders and attests collection. The issuer is also initially eligible. Issuer compromise and holder freezes remain risks.
-## Recorded walkthrough
+## Recordings
+[Watch the independent Agent check (MP4, 1:03)](./agent-review.mp4) · [Etherscan verification screenshot](evidence/verified-contract.jpg)
+
+The second recording revisits R-001 without signing. Inspect the saved request at 00:00, compare the historical block at 00:11–00:35 (MATCH ONLY), then see STOP at 00:39–01:03. The ID is spent, the holder has zero balance and the mandate has expired. Exit 2 signals a policy stop. The saved current-state fixture is from an earlier run at 12449154, while the video queries 12449203. Both are post-redemption. The clip trims setup, crops the input area and holds selected frames for readability.
+
+### Original redemption
 [Watch or download the Sepolia redemption (MP4, 1:04)](./receiva-walkthrough.mp4)
 
 The recording follows Account 3 through request R-001. Desktop and chat switches during the supervised review were removed for privacy. The remaining interface footage runs at normal speed in its original order, without narration or overlays. The [tool log](evidence/R-001.log) documents the off-screen Codex review.
@@ -66,3 +71,14 @@ The simulated cash receipt covers £90,000 outstanding face and £10,000 payable
 Run `node verify-extra.js` after installation. The [raw Sepolia creation receipt](deployment-receipt.json) was obtained with eth_getTransactionReceipt via PublicNode on 30 December 2026 and its fields cross-checked with dRPC. Offline checks compare it with the deployment summary.
 
 [R-9002](semantic-review.json) is an isolated, synthetic agent exercise using the R-001 holder and pre-burn balance, a new simulated digest and an assumed matching attestation. The remittance permits reversal. Codex inspected the request and chose STOP under [the review instructions](agent/SKILL.md). No transaction or wallet interaction occurred. At the simulated request time (expiry less 900 seconds), a hypothetical PROPOSE passes the structural gate. The actual STOP fails it. The script replays the gate decisions, not model inference. This single case does not measure accuracy.
+
+## Independent Sepolia check added after the original recording
+
+The [verified source](https://sepolia.etherscan.io/address/0x54224D0A73F811Fd79e4Db291501548aE54F85a9#code) matches the original deployment (Exact Match). This verifies source correspondence, not contract safety. The 64-second recording predates this enhancement. The new tool uses public Sepolia RPC with no signing key. Run from the project root after dependency installation.
+
+- Run `node agent/check.js --history` to query block 12443953, immediately before R-001. Expect MATCH ONLY. Archive access is required.
+- Run `node agent/check.js --current` to compare the historical request with the latest state. Expect STOP (exit 2) because R-001 has been used. A failure to query returns exit 1, not evidence of rejection on chain.
+- Run `node agent/chain-test.js` offline to check saved comparisons and adverse cases. See [before](evidence/chain-before.json) and [after](evidence/chain-current.json). The latter is a later observation, not the redemption block.
+- For a new supervised request, run `node agent/check.js --live` after inspect. A live PROPOSE independently repeats the check. Unavailable or inconsistent data stop the proposal. Compare the stored decision before proceeding. Human review and wallet confirmation remain necessary.
+
+The reviewer checks the pinned chain and contract, hashes the statement locally and compares five contract reads at one block. A single RPC endpoint can be wrong and state can change before signing. This reviewer check cannot authenticate the bank, prevent direct contract calls or make the local proposal file tamper-proof. The recorded local R-9002 dispute is an isolated semantic test, not an on-chain attestation.

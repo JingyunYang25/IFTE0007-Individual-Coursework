@@ -1,1 +1,1 @@
-{"name":"receiva","private":true,"type":"module","scripts":{"test":"node test.js && node agent/test.js","start":"node server.js"},"dependencies":{"@openzeppelin/contracts":"5.4.0","ethers":"6.15.0","ganache":"7.9.2","solc":"0.8.30"}}
+{"name":"receiva","private":true,"type":"module","scripts":{"test":"node test.js && node agent/test.js && node agent/chain-test.js","start":"node server.js"},"dependencies":{"@openzeppelin/contracts":"5.4.0","ethers":"6.15.0","ganache":"7.9.2","solc":"0.8.30"}}
