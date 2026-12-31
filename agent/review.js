@@ -1,5 +1,5 @@
 import fs from 'node:fs'
-import {gate} from './gate.js'
+
 const [action,reason]=process.argv.slice(2),read=f=>JSON.parse(fs.readFileSync('evidence/'+f+'.json'))
 const readonly = ['inspect','proposal','result'].includes(action)
 const file = action === 'inspect' ? 'request' : action
@@ -26,6 +26,16 @@ if (readonly) {
  const r=read('request')
  if(!['PROPOSE','STOP'].includes(action)||!reason)throw Error('Provide decision and reason')
  const p={intent:r,decision:action,reason}
- if(action==='PROPOSE')gate(r,p,Math.floor(Date.now()/1000))
+ if(action==='PROPOSE'){
+   try {
+     const {checkProposal}=await import('./chain.js')
+     p.chainCheck=await checkProposal(r,p)
+   } catch (e) {
+     p.decision='STOP'
+     p.reason='Independent check failed: '+(e.shortMessage||e.message)
+     process.exitCode=2
+   }
+ }
+ if(JSON.stringify(r)!==JSON.stringify(read('request')))throw Error('Request changed during review')
  fs.writeFileSync('evidence/proposal-'+Date.now()+'.json',JSON.stringify(p,null,2));fs.writeFileSync('evidence/proposal.json',JSON.stringify(p,null,2));console.log(p)
 }
