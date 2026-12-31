@@ -14,6 +14,26 @@ The recording follows Account 3 through request R-001. Desktop and chat switches
 | 00:49 | The [confirmed redemption](https://sepolia.etherscan.io/tx/0xda599aae29e912118338ac4db7ed77ff079f9e9a862e6fa63eabaeaba044429a) leaves 90,000 RCV outstanding, zero in the investor wallet and £10,000 payable. Cash remains pending. |
 | 00:56–01:04 | Reusing R-001 triggers a [rejection](evidence/sepolia-replay-rejection.json) before a second transaction is sent. |
 
+## Inspect the recorded redemption offline
+From the project root on Node 22 or 24, run the following without a wallet, network connection or AI account.
+
+```sh
+node agent/review.js inspect --sample
+node agent/review.js proposal --sample
+node agent/review.js result --sample
+```
+
+[Input](samples/R-001.json) is the historical browser snapshot for R-001. The recorded decision, human approval and result are in [the redemption record](evidence/sepolia-redemption.json). Expect PROPOSE, supply 100,000 to 90,000, holder 10,000 to zero and GBP 10,000 still payable. Compare the [R-9001 STOP](evidence/R-9001-rejection.json). After installation, run `node replay.js` and `node verify-extra.js` for consistency checks. These commands do not rerun the model.
+
+### Input schema
+- Strings: invoice, currency (GBP), note (untrusted remittance text), action (redeem), id (R- plus 1–12 digits).
+- Hex strings: contract, holder and recipient (20-byte addresses), digest (32 bytes).
+- Integer JSON numbers: chain (11155111), collected (whole GBP), balance and amount (whole RCV), at and expiry (Unix seconds UTC).
+- Booleans: eligible, used and matched. The browser reads the contract and compares its evidence digest with the local statement. The reviewer receives that snapshot and cannot verify the bank independently.
+
+### Live files
+Without a request, the three read commands default to the labelled sample. Explicit --sample always selects the historical run. Live files under evidence/ are generated in sequence: request.json after browser submission, proposal.json after a supervised decision, approval.json after UI consent and result.json after chain confirmation. Never copy historical files into these paths. PROPOSE and STOP require a live request. A historical sample cannot sign or write a new decision.
+
 ## Reproduce
 Node 22 or 24, npm install --ignore-scripts, npm test, npm start. Open http://127.0.0.1:4173 in Chrome. Only run locally, one reviewer at a time. Tests use in-memory Ganache chain 1337. Local negative cases use static calls. See evidence/local.json and evidence/gate-tests.json. These are not public receipts. Ganache may fall back to JavaScript. No keys needed.
 ## Remix
