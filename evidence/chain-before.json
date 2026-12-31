@@ -1,0 +1,20 @@
+{
+  "mode": "--history",
+  "scope": "Read-only comparison. No approval or transaction.",
+  "state": {
+    "chain": 11155111,
+    "contract": "0x54224D0A73F811Fd79e4Db291501548aE54F85a9",
+    "block": 12443953,
+    "hash": "0xda4197d821c4eae2f29dcc83adc0ce34aeb42f125dd40ca7ae8824a7a72d7f1a",
+    "timestamp": 1798648824,
+    "holder": "0xeCB18BA9713C679e1C6279e23e1D500e313f5c08",
+    "id": "R-001",
+    "balance": "10000",
+    "eligible": true,
+    "used": false,
+    "observed": "1798648152",
+    "digest": "0xb53ac0acd0fa30a5bfa609b9c0bca0c28fe63e12fb647cf771a710d65dcc9063"
+  },
+  "issues": [],
+  "outcome": "MATCH ONLY"
+}

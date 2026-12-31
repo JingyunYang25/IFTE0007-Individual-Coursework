@@ -1,0 +1,24 @@
+{
+  "mode": "--current",
+  "scope": "Read-only comparison. No approval or transaction.",
+  "state": {
+    "chain": 11155111,
+    "contract": "0x54224D0A73F811Fd79e4Db291501548aE54F85a9",
+    "block": 12449154,
+    "hash": "0x451881a22ee1243591e1e7baedef39dc69b059ff5c3c06590eeeca9c18bcefd7",
+    "timestamp": 1798721436,
+    "holder": "0xeCB18BA9713C679e1C6279e23e1D500e313f5c08",
+    "id": "R-001",
+    "balance": "0",
+    "eligible": true,
+    "used": true,
+    "observed": "1798648152",
+    "digest": "0xb53ac0acd0fa30a5bfa609b9c0bca0c28fe63e12fb647cf771a710d65dcc9063"
+  },
+  "issues": [
+    "balance",
+    "request already used or inconsistent",
+    "Expired or invalid mandate"
+  ],
+  "outcome": "STOP"
+}
